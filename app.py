@@ -1,12 +1,3 @@
-import joblib
-
-similarity_matrix = joblib.load(
-    "models/similarity_matrix.pkl"
-)
-
-user_product_matrix = joblib.load(
-    "models/user_product_matrix.pkl"
-)
 import streamlit as st
 import pandas as pd
 import numpy as np
