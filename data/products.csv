@@ -1,0 +1,51 @@
+product_id,product_name,category
+1,iPhone 15,Electronics
+2,Samsung Galaxy S24,Electronics
+3,Google Pixel 9,Electronics
+4,OnePlus 13,Electronics
+5,Xiaomi 15 Pro,Electronics
+6,MacBook Air M3,Laptops
+7,Dell XPS 13,Laptops
+8,HP Spectre x360,Laptops
+9,Lenovo ThinkPad X1,Laptops
+10,Asus ROG Zephyrus,Laptops
+11,Nike Running Shoes,Fashion
+12,Adidas Ultraboost,Fashion
+13,Puma Sneakers,Fashion
+14,Levi's Jeans,Fashion
+15,Allen Solly Shirt,Fashion
+16,Sony WH-1000XM5,Accessories
+17,Boat Airdopes,Accessories
+18,JBL Flip 6,Accessories
+19,Apple AirPods Pro,Accessories
+20,Noise Smartwatch,Accessories
+21,LG OLED TV,Electronics
+22,Samsung QLED TV,Electronics
+23,Amazon Echo Dot,Smart Home
+24,Google Nest Hub,Smart Home
+25,Philips Smart Bulb,Smart Home
+26,Canon EOS R50,Cameras
+27,Sony Alpha A6400,Cameras
+28,Fujifilm X-T30,Cameras
+29,Kindle Paperwhite,Books
+30,Harry Potter Box Set,Books
+31,Atomic Habits,Books
+32,The Psychology of Money,Books
+33,Rich Dad Poor Dad,Books
+34,Instant Pot Cooker,Home
+35,Prestige Pressure Cooker,Home
+36,Dyson Vacuum Cleaner,Home
+37,Milton Water Bottle,Home
+38,Cello Lunch Box,Home
+39,Cricket Bat SG,Sports
+40,Adidas Football,Sports
+41,Yonex Badminton Racket,Sports
+42,Cosco Basketball,Sports
+43,Study Table,Furniture
+44,Office Chair,Furniture
+45,Bean Bag,Furniture
+46,Wooden Bookshelf,Furniture
+47,Samsung SSD 1TB,Computer Accessories
+48,Logitech MX Master 3S,Computer Accessories
+49,Mechanical Keyboard,Computer Accessories
+50,Gaming Monitor 27 Inch,Computer Accessories
